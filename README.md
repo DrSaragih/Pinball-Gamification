@@ -1,17 +1,14 @@
-# North Pole — Toy Factory Pinball
+# Firstbloom — Garden Pinball
 
-Game web pinball bertema pabrik mainan Natal. Ilustrasi arena digambar khusus melalui Canvas, dengan enam hadiah dummy, susunan pin acak, simulasi pantulan, dan musik sintetis Web Audio.
+Permainan pinball bertema taman bunga dengan arena Canvas, ilustrasi WebP lokal, dan musik Web Audio. Kumpulkan Kosmos, Aster, Violet, Dahlia, Poppy, dan Floks dalam satu sesi. Koleksi direset saat halaman dimuat ulang.
 
 ## Menjalankan
 
-Memerlukan Python 3; tidak ada dependensi npm atau API key.
+Gunakan Node.js, npm dan Python 3. Tidak perlu memasang paket tambahan.
 
-```sh
-npm run dev
-```
+- `npm run dev` menjalankan server statis pada port 3000.
+- `npm test` memeriksa sintaks dan menyimulasikan 100 tembakan untuk menguji fisika, batas arena, variasi hasil, hitungan putaran, dan kesiapan tombol setelah bola mendarat.
 
-Server berjalan pada port 3000. Tahan tombol Shoot atau Space untuk mengisi tenaga, lalu lepaskan untuk melontarkan bola dari jalur pegas. Tenaga memengaruhi arah masuk bola. Tiga bumper bergerak dan gerak lambat di dekat hadiah menambah variasi pantulan. Arena memakai efek kedalaman 2.5D melalui Canvas/CSS, bukan mesin fisika 3D. Musik dimulai pada interaksi Shoot pertama; tombol Sound menyalakan/mematikan audio. Slider Volume mengatur musik dan efek suara (default 85%), dengan kompresor untuk membatasi puncak audio. Acak posisi pin tersedia saat bola tidak bergerak dan tombol Shoot tidak ditahan. Setiap tembakan juga menghasilkan susunan pin baru.
+Tahan Lontarkan atau Spasi untuk mengisi daya, lalu lepas. Kekuatan menentukan arah masuk bola. Setiap tembakan mengacak pin. Tiga bunga bergerak memantulkan bola di dekat enam petak koleksi.
 
-`npm test` memeriksa sintaks JavaScript dan menjalankan 100 simulasi tembakan untuk memvalidasi penyelesaian permainan, batas arena, hitungan hadiah, serta tombol Shoot yang kembali aktif. Font Google bersifat opsional; font sistem digunakan jika offline.
-
-Hadiah bersifat demonstrasi, belum memiliki backend, inventori, atau distribusi hadiah riil. Simulasi menggunakan fisika lokal di browser dan bukan mekanisme undian aman.
+Musik dimulai saat peluncuran pertama. Gunakan tombol musik dan pengatur volume untuk menyesuaikan suara.
