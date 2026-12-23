@@ -65,3 +65,57 @@ main{grid-template-columns:100%}
 #shuffle{grid-column:1/-1}
 #prizes{max-width:260px;margin:auto}
 }
+
+#theme{display:block;margin:0 auto 18px;padding:7px 18px;font-size:13px}
+header{height:clamp(130px,17vh,180px)}
+.night{
+  color:#fff4da;
+  background:#101630 url(moon.webp) center/cover fixed no-repeat;
+  accent-color:#deb4fb;
+}
+.night h1{color:#fff5d9;text-shadow:0 0 24px #bfa5ff77}
+.night i{color:#efbdff}
+.night .logo,.night .label,.night strong{color:#ffdc99}
+.night aside,.night dialog{
+  background:linear-gradient(155deg,#292855f5,#101934f5);
+  border-color:#efce95;
+  outline-color:#c1a7f14a;
+  box-shadow:0 12px 32px #06041e88;
+}
+.night button,.night kbd,.night #shuffle{
+  background:#222146ed;
+  color:#fff1d7;
+  border-color:#d0b3e6a3;
+}
+.night button:hover,.night #shuffle:hover{background:#484074}
+.night .machine{
+  background:linear-gradient(140deg,#74659e,#322953 48%,#65528a);
+  box-shadow:0 0 0 3px #413664,0 9px #201837,0 0 36px #b6a5ff88,inset 0 2px #e7ceff77;
+}
+.night canvas{
+  background:radial-gradient(ellipse at 45% 80%,#274f70,#302859 64%,#17142e);
+  box-shadow:0 0 0 2px #ffdca5,inset 0 0 26px #080c29;
+}
+.night .slot{
+  background:linear-gradient(#48416e,#25234d);
+  border:1px solid #d6ab7280;
+  box-shadow:inset 0 2px #ffffff33;
+}
+.night .active{background:#80538a;box-shadow:0 0 18px #ffd285}
+.night .slot svg,.night .found,.night .gift-art{filter:drop-shadow(0 0 9px #efb2ff66)}
+.night .counter,.night .track{background:#090e2d99}
+.night .divider,.night label{border-color:#e2b7f24d}
+.night #shoot{
+  background:linear-gradient(#f6c3ec,#c499fd);
+  border-color:#ffe2b3;
+  color:#301943;
+  box-shadow:0 4px #86589b,0 0 20px #db96ff50;
+}
+.night input{accent-color:#e2bcff}
+.night #power-fill{background:linear-gradient(90deg,#a795ff,#ffc5dc,#ffdb82)}
+@media(max-width:620px){
+  header{height:115px}
+  header button{padding:6px;font-size:11px}
+  #theme{position:relative;width:fit-content;margin:-41px auto 23px;padding:6px;font-size:11px}
+  .night{background-size:auto 100%}
+}

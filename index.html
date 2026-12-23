@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Firstbloom • Pinball Taman Bunga</title>
-<link rel="stylesheet" href="style.css?v=firstbloom-1">
+<link rel="stylesheet" href="style.css?v=moon-2">
 </head>
-<body>
+<body class="night">
 <header>
 <button onclick="document.querySelector('dialog').showModal()">ⓘ &nbsp;Cara main</button>
-<div class="logo"><h1>First<i>bloom</i></h1><div>✦　 GARDEN PINBALL 　✦</div></div>
+<div class="logo"><h1>First<i>bloom</i></h1><div>✦　 <span id="edition">MOONLIT GARDEN</span> 　✦</div></div>
 <button id="sound" aria-pressed="false">♫　<span>Musik mati</span></button>
 </header>
 <dialog aria-labelledby="help">
@@ -19,6 +19,7 @@
 <p>Kumpulkan enam jenis bunga sebelum memuat ulang halaman. Koleksi ini hanya untuk bermain.</p>
 <form method="dialog"><button>Mengerti</button></form>
 </dialog>
+<button id="theme" aria-label="Tema malam" aria-pressed="true">☀　Tema siang</button>
 <main>
 <aside class="collection">
 <div class="label">✦　KERANJANGKU　✦</div>
@@ -44,5 +45,5 @@
 <input id="volume" type="range" min="0" max="100" value="85">
 </aside>
 </main>
-<script src="game.js?v=firstbloom-1"></script>
+<script src="game.js?v=moon-2"></script>
 </body></html>

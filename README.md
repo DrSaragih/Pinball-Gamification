@@ -12,3 +12,5 @@ Gunakan Node.js, npm dan Python 3. Tidak perlu memasang paket tambahan.
 Tahan Lontarkan atau Spasi untuk mengisi daya, lalu lepas. Kekuatan menentukan arah masuk bola. Setiap tembakan mengacak pin. Tiga bunga bergerak memantulkan bola di dekat enam petak koleksi.
 
 Musik dimulai saat peluncuran pertama. Gunakan tombol musik dan pengatur volume untuk menyesuaikan suara.
+
+Tema awal Moonlit Garden menampilkan kunang-kunang di arena. Tombol Tema siang dan Tema malam mengganti suasana tanpa mengulang putaran atau menghapus koleksi.
